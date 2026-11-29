@@ -1,9 +1,9 @@
 {
   "assets": {
     "Gold": {
-      "price": 3668.5,
+      "price": 3717.5,
       "start_price": 4329.6,
-      "ytd_pct": -15.27,
+      "ytd_pct": -14.14,
       "color": "#ffd700",
       "chart": [
         {
@@ -916,7 +916,11 @@
         },
         {
           "t": "2026-11-27",
-          "v": 84.73
+          "v": 84.06
+        },
+        {
+          "t": "2026-11-29",
+          "v": 85.86
         }
       ]
     },
@@ -1841,9 +1845,9 @@
       ]
     },
     "Bitcoin": {
-      "price": 59846.75,
+      "price": 59918.34,
       "start_price": 88731.98,
-      "ytd_pct": -32.55,
+      "ytd_pct": -32.47,
       "color": "#ff8800",
       "chart": [
         {
@@ -3176,14 +3180,14 @@
         },
         {
           "t": "2026-11-29",
-          "v": 67.45
+          "v": 67.53
         }
       ]
     },
     "Silver": {
-      "price": 43.7,
+      "price": 44.31,
       "start_price": 70.56,
-      "ytd_pct": -38.06,
+      "ytd_pct": -37.21,
       "color": "#aaaaaa",
       "chart": [
         {
@@ -4096,7 +4100,11 @@
         },
         {
           "t": "2026-11-27",
-          "v": 61.94
+          "v": 61.18
+        },
+        {
+          "t": "2026-11-29",
+          "v": 62.79
         }
       ]
     },
@@ -5953,9 +5961,9 @@
       ]
     },
     "DXY": {
-      "price": 104.01,
+      "price": 104.07,
       "start_price": 98.42,
-      "ytd_pct": 5.68,
+      "ytd_pct": 5.74,
       "color": "#aa44ff",
       "chart": [
         {
@@ -6869,6 +6877,10 @@
         {
           "t": "2026-11-27",
           "v": 105.68
+        },
+        {
+          "t": "2026-11-29",
+          "v": 105.74
         }
       ]
     }
@@ -6879,5 +6891,5 @@
     "reliability": "live",
     "notes": "All assets rebased to 100 at Jan 1 of current year for YTD comparison. S&P 500 added Apr 2026 to show gold/stocks divergence during Liberation Day tariff event."
   },
-  "last_updated": "2026-11-29T17:34:24Z"
+  "last_updated": "2026-11-29T23:53:14Z"
 }
