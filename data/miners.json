@@ -13,7 +13,7 @@
       "forward_pe": null,
       "ev_ebitda": null,
       "dividend_yield": 82.0,
-      "vs_gold_ytd": 8.3,
+      "vs_gold_ytd": 7.63,
       "sparkline": [
         {
           "t": "2026-05-28",
@@ -542,7 +542,7 @@
       "forward_pe": null,
       "ev_ebitda": null,
       "dividend_yield": 277.0,
-      "vs_gold_ytd": -0.3,
+      "vs_gold_ytd": -0.97,
       "sparkline": [
         {
           "t": "2026-05-28",
@@ -1071,10 +1071,10 @@
       "forward_pe": 10.8,
       "ev_ebitda": 12.3,
       "dividend_yield": 199.0,
-      "vs_gold_ytd": 36.19,
+      "vs_gold_ytd": 35.52,
       "aisc": 1050,
       "production_koz": 4100,
-      "margin": 2589.6,
+      "margin": 2618.5,
       "sparkline": [
         {
           "t": "2026-05-28",
@@ -1603,10 +1603,10 @@
       "forward_pe": 10.8,
       "ev_ebitda": 6.1,
       "dividend_yield": 97.0,
-      "vs_gold_ytd": 22.48,
+      "vs_gold_ytd": 21.81,
       "aisc": 1400,
       "production_koz": 5500,
-      "margin": 2239.6,
+      "margin": 2268.5,
       "sparkline": [
         {
           "t": "2026-05-27",
@@ -2139,10 +2139,10 @@
       "forward_pe": 15.1,
       "ev_ebitda": 8.0,
       "dividend_yield": 104.0,
-      "vs_gold_ytd": 18.27,
+      "vs_gold_ytd": 17.6,
       "aisc": 1150,
       "production_koz": 3500,
-      "margin": 2489.6,
+      "margin": 2518.5,
       "sparkline": [
         {
           "t": "2026-05-28",
@@ -2671,10 +2671,10 @@
       "forward_pe": 10.5,
       "ev_ebitda": 7.9,
       "dividend_yield": 57.0,
-      "vs_gold_ytd": -11.3,
+      "vs_gold_ytd": -11.97,
       "aisc": 1050,
       "production_koz": 550,
-      "margin": 2589.6,
+      "margin": 2618.5,
       "sparkline": [
         {
           "t": "2026-05-28",
@@ -3203,10 +3203,10 @@
       "forward_pe": 26.9,
       "ev_ebitda": 20.8,
       "dividend_yield": 60.0,
-      "vs_gold_ytd": 27.77,
+      "vs_gold_ytd": 27.1,
       "aisc": 450,
       "production_koz": 800,
-      "margin": 3189.6,
+      "margin": 3218.5,
       "sparkline": [
         {
           "t": "2026-05-27",
@@ -3739,10 +3739,10 @@
       "forward_pe": 30.1,
       "ev_ebitda": 22.6,
       "dividend_yield": 66.0,
-      "vs_gold_ytd": 41.05,
+      "vs_gold_ytd": 40.38,
       "aisc": 400,
       "production_koz": 720,
-      "margin": 3239.6,
+      "margin": 3268.5,
       "sparkline": [
         {
           "t": "2026-05-28",
@@ -4259,12 +4259,8 @@
       ]
     }
   },
-  "gdx_gold_ratio": 0.021755,
+  "gdx_gold_ratio": 0.021584,
   "gdx_gold_ratio_chart": [
-    {
-      "t": "2025-11-28",
-      "v": 0.01942
-    },
     {
       "t": "2025-12-01",
       "v": 0.019234
@@ -5263,7 +5259,7 @@
     },
     {
       "t": "2026-11-27",
-      "v": 0.021755
+      "v": 0.021584
     }
   ],
   "mining_production": {
@@ -5367,5 +5363,5 @@
     "reliability": "live (prices) / estimate (AISC, production)",
     "notes": "AISC and production data sourced from company annual reports / consensus estimates. Updated manually quarterly."
   },
-  "last_updated": "2026-11-29T00:20:36Z"
+  "last_updated": "2026-11-29T08:30:49Z"
 }
