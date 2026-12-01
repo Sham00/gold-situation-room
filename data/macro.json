@@ -1,11 +1,7 @@
 {
-  "real_yield_10y": 2.73,
-  "real_yield_10y_date": "2026-11-25",
+  "real_yield_10y": 2.79,
+  "real_yield_10y_date": "2026-11-27",
   "real_yield_10y_chart": [
-    {
-      "t": "2025-11-24",
-      "v": 1.81
-    },
     {
       "t": "2025-11-25",
       "v": 1.79
@@ -1009,6 +1005,10 @@
     {
       "t": "2026-11-25",
       "v": 2.73
+    },
+    {
+      "t": "2026-11-27",
+      "v": 2.79
     }
   ],
   "fed_funds": 3.88,
@@ -4047,13 +4047,9 @@
       "v": 23489.1
     }
   ],
-  "us_10y": 4.85,
-  "us_10y_date": "2026-11-25",
+  "us_10y": 4.94,
+  "us_10y_date": "2026-11-27",
   "us_10y_chart": [
-    {
-      "t": "2025-11-24",
-      "v": 4.04
-    },
     {
       "t": "2025-11-25",
       "v": 4.01
@@ -5057,10 +5053,14 @@
     {
       "t": "2026-11-25",
       "v": 4.85
+    },
+    {
+      "t": "2026-11-27",
+      "v": 4.94
     }
   ],
-  "dxy": 104.44,
-  "dxy_date": "2026-11-30",
+  "dxy": 104.15,
+  "dxy_date": "2026-12-01",
   "dxy_chart": [
     {
       "t": "2025-12-01",
@@ -6064,11 +6064,15 @@
     },
     {
       "t": "2026-11-30",
-      "v": 104.44
+      "v": 104.39
+    },
+    {
+      "t": "2026-12-01",
+      "v": 104.15
     }
   ],
-  "vix": 21.68,
-  "vix_date": "2026-11-30",
+  "vix": 21.17,
+  "vix_date": "2026-12-01",
   "vix_chart": [
     {
       "t": "2025-12-01",
@@ -7084,7 +7088,11 @@
     },
     {
       "t": "2026-11-30",
-      "v": 21.68
+      "v": 21.96
+    },
+    {
+      "t": "2026-12-01",
+      "v": 21.17
     }
   ],
   "data_sources": {
@@ -8099,11 +8107,15 @@
     },
     {
       "t": "2026-11-30",
-      "v": 3658.5
+      "v": 3665.8
+    },
+    {
+      "t": "2026-12-01",
+      "v": 3678.0
     }
   ],
   "next_fomc_date": "2026-12-09",
-  "days_to_fomc": 9,
+  "days_to_fomc": 8,
   "data_quality": {
     "source": "yfinance (TNX, RINF, TIP, DX-Y.NYB, ^VIX, ^GSPC, BTC-USD, CL=F) + FRED-proxy estimates",
     "freshness": "daily",
@@ -8115,5 +8127,5 @@
   "lease_rate_6m": 0.582,
   "lease_rate_source": "Estimated from futures basis (GOFO proxy). GOFO discontinued by LBMA in 2015; this uses GC=F term structure.",
   "backwardation": false,
-  "last_updated": "2026-11-30T21:02:17Z"
+  "last_updated": "2026-12-01T10:32:36Z"
 }
