@@ -5059,13 +5059,9 @@
       "v": 5.08
     }
   ],
-  "dxy": 104.94,
-  "dxy_date": "2026-12-04",
+  "dxy": 104.9,
+  "dxy_date": "2026-12-05",
   "dxy_chart": [
-    {
-      "t": "2025-12-04",
-      "v": 98.99
-    },
     {
       "t": "2025-12-05",
       "v": 98.99
@@ -6068,11 +6064,11 @@
     },
     {
       "t": "2026-12-04",
-      "v": 104.94
+      "v": 104.9
     }
   ],
   "vix": 21.67,
-  "vix_date": "2026-12-04",
+  "vix_date": "2026-12-05",
   "vix_chart": [
     {
       "t": "2025-12-04",
@@ -7106,10 +7102,6 @@
   },
   "gold_1y_chart": [
     {
-      "t": "2025-12-04",
-      "v": 4243.0
-    },
-    {
       "t": "2025-12-05",
       "v": 4243.0
     },
@@ -8111,11 +8103,11 @@
     },
     {
       "t": "2026-12-04",
-      "v": 3820.1
+      "v": 3783.3
     }
   ],
   "next_fomc_date": "2026-12-09",
-  "days_to_fomc": 5,
+  "days_to_fomc": 4,
   "data_quality": {
     "source": "yfinance (TNX, RINF, TIP, DX-Y.NYB, ^VIX, ^GSPC, BTC-USD, CL=F) + FRED-proxy estimates",
     "freshness": "daily",
@@ -8127,5 +8119,5 @@
   "lease_rate_6m": 0.582,
   "lease_rate_source": "Estimated from futures basis (GOFO proxy). GOFO discontinued by LBMA in 2015; this uses GC=F term structure.",
   "backwardation": false,
-  "last_updated": "2026-12-04T23:43:16Z"
+  "last_updated": "2026-12-05T07:03:45Z"
 }
