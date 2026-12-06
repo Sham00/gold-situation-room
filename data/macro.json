@@ -5059,7 +5059,7 @@
       "v": 5.08
     }
   ],
-  "dxy": 104.9,
+  "dxy": 104.94,
   "dxy_date": "2026-12-06",
   "dxy_chart": [
     {
@@ -6061,6 +6061,10 @@
     {
       "t": "2026-12-04",
       "v": 104.9
+    },
+    {
+      "t": "2026-12-06",
+      "v": 104.94
     }
   ],
   "vix": 21.67,
@@ -8111,5 +8115,5 @@
   "lease_rate_6m": 0.582,
   "lease_rate_source": "Estimated from futures basis (GOFO proxy). GOFO discontinued by LBMA in 2015; this uses GC=F term structure.",
   "backwardation": false,
-  "last_updated": "2026-12-06T16:14:57Z"
+  "last_updated": "2026-12-06T23:08:44Z"
 }
