@@ -1588,7 +1588,7 @@
       "week4_pct": -2.86,
       "market_cap": 118914883584,
       "pe_ratio": 13.3,
-      "forward_pe": 11.5,
+      "forward_pe": 11.8,
       "ev_ebitda": 6.6,
       "dividend_yield": 91.0,
       "vs_gold_ytd": 26.7,
@@ -2643,8 +2643,8 @@
       "ytd_pct": -21.12,
       "week4_pct": 0.68,
       "market_cap": 12623806464,
-      "pe_ratio": 12.0,
-      "forward_pe": 11.3,
+      "pe_ratio": 11.2,
+      "forward_pe": 11.4,
       "ev_ebitda": 8.6,
       "dividend_yield": 53.0,
       "vs_gold_ytd": -8.5,
@@ -3166,12 +3166,12 @@
       "name": "Wheaton Precious Metals",
       "type": "miner",
       "price": 139.29,
-      "change": 2.75,
-      "change_pct": 2.01,
+      "change": 2.42,
+      "change_pct": 1.77,
       "ytd_pct": 18.89,
       "week4_pct": 6.1,
       "market_cap": 63263977472,
-      "pe_ratio": 30.3,
+      "pe_ratio": 28.3,
       "forward_pe": 28.6,
       "ev_ebitda": 22.1,
       "dividend_yield": 56.0,
@@ -3699,7 +3699,7 @@
       "ytd_pct": 29.93,
       "week4_pct": 11.32,
       "market_cap": 51911622656,
-      "pe_ratio": 33.2,
+      "pe_ratio": 32.5,
       "forward_pe": 31.6,
       "ev_ebitda": 23.5,
       "dividend_yield": 65.0,
@@ -4221,10 +4221,6 @@
   },
   "gdx_gold_ratio": 0.021902,
   "gdx_gold_ratio_chart": [
-    {
-      "t": "2025-12-05",
-      "v": 0.01896
-    },
     {
       "t": "2025-12-08",
       "v": 0.018633
@@ -5327,5 +5323,5 @@
     "reliability": "live (prices) / estimate (AISC, production)",
     "notes": "AISC and production data sourced from company annual reports / consensus estimates. Updated manually quarterly."
   },
-  "last_updated": "2026-12-05T23:00:59Z"
+  "last_updated": "2026-12-06T06:53:49Z"
 }
