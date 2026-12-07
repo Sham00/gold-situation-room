@@ -43,7 +43,7 @@
     {
       "event": "Current",
       "year": 2026,
-      "price": 3783.0
+      "price": 3791.0
     }
   ],
   "decade_returns": [
@@ -1275,7 +1275,7 @@
     },
     {
       "t": "2026-12-01",
-      "v": 3783.3
+      "v": 3790.8
     }
   ],
   "real_gold_chart": [
@@ -2781,8 +2781,8 @@
     },
     {
       "t": "2026-12-01",
-      "v": 3783.3,
-      "nominal": 3783.3
+      "v": 3790.8,
+      "nominal": 3790.8
     }
   ],
   "seasonal_monthly": [
@@ -2854,7 +2854,7 @@
     },
     {
       "month": "Dec",
-      "avg_return": 1.12,
+      "avg_return": 1.13,
       "positive_pct": 70.0,
       "n": 23
     }
@@ -3010,5 +3010,5 @@
     "reliability": "live (recent) / hardcoded (pre-2000)",
     "notes": "Pre-2000 data from London PM Fix annual averages. Seasonality uses full available history. Real price uses BLS CPI-U annual averages. Drawdown history uses daily data post-2000."
   },
-  "last_updated": "2026-12-06T23:09:01Z"
+  "last_updated": "2026-12-07T07:26:41Z"
 }

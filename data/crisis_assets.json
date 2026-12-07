@@ -1,9 +1,9 @@
 {
   "assets": {
     "Gold": {
-      "price": 3783.3,
+      "price": 3790.8,
       "start_price": 4329.6,
-      "ytd_pct": -12.62,
+      "ytd_pct": -12.44,
       "color": "#ffd700",
       "chart": [
         {
@@ -937,6 +937,10 @@
         {
           "t": "2026-12-04",
           "v": 87.38
+        },
+        {
+          "t": "2026-12-07",
+          "v": 87.56
         }
       ]
     },
@@ -1881,9 +1885,9 @@
       ]
     },
     "Bitcoin": {
-      "price": 46280.39,
+      "price": 48102.53,
       "start_price": 88731.98,
-      "ytd_pct": -47.84,
+      "ytd_pct": -45.79,
       "color": "#ff8800",
       "chart": [
         {
@@ -3244,14 +3248,18 @@
         },
         {
           "t": "2026-12-06",
-          "v": 52.16
+          "v": 52.3
+        },
+        {
+          "t": "2026-12-07",
+          "v": 54.21
         }
       ]
     },
     "Silver": {
-      "price": 46.12,
+      "price": 45.92,
       "start_price": 70.56,
-      "ytd_pct": -34.63,
+      "ytd_pct": -34.91,
       "color": "#aaaaaa",
       "chart": [
         {
@@ -4184,7 +4192,11 @@
         },
         {
           "t": "2026-12-04",
-          "v": 65.37
+          "v": 64.75
+        },
+        {
+          "t": "2026-12-07",
+          "v": 65.09
         }
       ]
     },
@@ -6081,9 +6093,9 @@
       ]
     },
     "DXY": {
-      "price": 104.94,
+      "price": 104.91,
       "start_price": 98.42,
-      "ytd_pct": 6.63,
+      "ytd_pct": 6.59,
       "color": "#aa44ff",
       "chart": [
         {
@@ -7019,8 +7031,8 @@
           "v": 106.58
         },
         {
-          "t": "2026-12-06",
-          "v": 106.63
+          "t": "2026-12-07",
+          "v": 106.59
         }
       ]
     }
@@ -7031,5 +7043,5 @@
     "reliability": "live",
     "notes": "All assets rebased to 100 at Jan 1 of current year for YTD comparison. S&P 500 added Apr 2026 to show gold/stocks divergence during Liberation Day tariff event."
   },
-  "last_updated": "2026-12-06T23:09:04Z"
+  "last_updated": "2026-12-07T07:26:45Z"
 }
