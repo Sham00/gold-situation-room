@@ -1,9 +1,9 @@
 {
   "assets": {
     "Gold": {
-      "price": 3743.7,
+      "price": 3730.5,
       "start_price": 4329.6,
-      "ytd_pct": -13.53,
+      "ytd_pct": -13.84,
       "color": "#ffd700",
       "chart": [
         {
@@ -957,6 +957,10 @@
         {
           "t": "2026-12-11",
           "v": 86.47
+        },
+        {
+          "t": "2026-12-14",
+          "v": 86.16
         }
       ]
     },
@@ -1921,9 +1925,9 @@
       ]
     },
     "Bitcoin": {
-      "price": 47638.16,
+      "price": 47404.2,
       "start_price": 88731.98,
-      "ytd_pct": -46.31,
+      "ytd_pct": -46.58,
       "color": "#ff8800",
       "chart": [
         {
@@ -3312,14 +3316,18 @@
         },
         {
           "t": "2026-12-13",
-          "v": 53.69
+          "v": 53.63
+        },
+        {
+          "t": "2026-12-14",
+          "v": 53.42
         }
       ]
     },
     "Silver": {
-      "price": 43.68,
+      "price": 43.29,
       "start_price": 70.56,
-      "ytd_pct": -38.09,
+      "ytd_pct": -38.64,
       "color": "#aaaaaa",
       "chart": [
         {
@@ -4272,7 +4280,11 @@
         },
         {
           "t": "2026-12-11",
-          "v": 61.91
+          "v": 61.36
+        },
+        {
+          "t": "2026-12-14",
+          "v": 61.36
         }
       ]
     },
@@ -6209,9 +6221,9 @@
       ]
     },
     "DXY": {
-      "price": 105.51,
+      "price": 105.53,
       "start_price": 98.42,
-      "ytd_pct": 7.2,
+      "ytd_pct": 7.23,
       "color": "#aa44ff",
       "chart": [
         {
@@ -7165,6 +7177,10 @@
         {
           "t": "2026-12-11",
           "v": 107.2
+        },
+        {
+          "t": "2026-12-14",
+          "v": 107.23
         }
       ]
     }
@@ -7175,5 +7191,5 @@
     "reliability": "live",
     "notes": "All assets rebased to 100 at Jan 1 of current year for YTD comparison. S&P 500 added Apr 2026 to show gold/stocks divergence during Liberation Day tariff event."
   },
-  "last_updated": "2026-12-13T17:17:37Z"
+  "last_updated": "2026-12-14T07:35:16Z"
 }
