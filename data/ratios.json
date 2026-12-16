@@ -1,10 +1,10 @@
 {
   "ratios": {
-    "gold_silver": 87.0304,
-    "gold_oil": 47.7419,
-    "gold_spx": NaN,
-    "gold_btc": 0.0835,
-    "gold_copper": 690.4414
+    "gold_silver": 86.4332,
+    "gold_oil": 46.6603,
+    "gold_spx": 0.5273,
+    "gold_btc": 0.0837,
+    "gold_copper": 689.2138
   },
   "ratio_charts": {
     "gold_silver": [
@@ -1014,7 +1014,7 @@
       },
       {
         "t": "2026-12-16",
-        "v": 87.0304
+        "v": 86.4332
       }
     ],
     "gold_oil": [
@@ -2024,14 +2024,10 @@
       },
       {
         "t": "2026-12-16",
-        "v": 47.7419
+        "v": 46.6603
       }
     ],
     "gold_spx": [
-      {
-        "t": "2025-12-16",
-        "v": 0.6371
-      },
       {
         "t": "2025-12-17",
         "v": 0.6507
@@ -3030,7 +3026,11 @@
       },
       {
         "t": "2026-12-15",
-        "v": NaN
+        "v": 0.5423
+      },
+      {
+        "t": "2026-12-16",
+        "v": 0.5273
       }
     ],
     "gold_btc": [
@@ -4040,7 +4040,7 @@
       },
       {
         "t": "2026-12-16",
-        "v": 0.0835
+        "v": 0.0837
       }
     ],
     "gold_copper": [
@@ -5050,7 +5050,7 @@
       },
       {
         "t": "2026-12-16",
-        "v": 690.1821
+        "v": 689.2138
       }
     ]
   },
@@ -5058,20 +5058,20 @@
     "gold_silver": {
       "min": 49.3406,
       "max": 120.1717,
-      "mean": 81.0386,
-      "current_percentile": 76.9
+      "mean": 81.0375,
+      "current_percentile": 74.2
     },
     "gold_oil": {
       "min": 15.5424,
       "max": 101.7414,
-      "mean": 32.7853,
-      "current_percentile": 83.2
+      "mean": 32.7833,
+      "current_percentile": 82.0
     },
     "gold_spx": {
       "min": 0.3788,
       "max": 0.7654,
-      "mean": 0.4938,
-      "current_percentile": 0.0
+      "mean": 0.4937,
+      "current_percentile": 73.8
     },
     "gold_btc": {
       "min": 0.0257,
@@ -5082,8 +5082,8 @@
     "gold_copper": {
       "min": 373.5319,
       "max": 896.0743,
-      "mean": 543.2427,
-      "current_percentile": 86.8
+      "mean": 543.2408,
+      "current_percentile": 86.6
     }
   },
   "dxy_chart": [
@@ -6088,8 +6088,12 @@
       "v": 105.92
     },
     {
+      "t": "2026-12-15",
+      "v": 105.72
+    },
+    {
       "t": "2026-12-16",
-      "v": 106.33
+      "v": 106.59
     }
   ],
   "gold_1y_chart": [
@@ -7099,7 +7103,7 @@
     },
     {
       "t": "2026-12-16",
-      "v": 3676.6
+      "v": 3677.3
     }
   ],
   "data_quality": {
@@ -7108,5 +7112,5 @@
     "reliability": "live",
     "notes": "All ratios computed from daily closing prices via yfinance."
   },
-  "last_updated": "2026-12-16T12:14:04Z"
+  "last_updated": "2026-12-16T21:35:53Z"
 }
