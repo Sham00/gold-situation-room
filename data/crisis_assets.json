@@ -1,9 +1,9 @@
 {
   "assets": {
     "Gold": {
-      "price": 3678.0,
+      "price": 3690.8,
       "start_price": 4329.6,
-      "ytd_pct": -15.05,
+      "ytd_pct": -14.75,
       "color": "#ffd700",
       "chart": [
         {
@@ -968,7 +968,7 @@
         },
         {
           "t": "2026-12-16",
-          "v": 84.95
+          "v": 85.25
         }
       ]
     },
@@ -1945,9 +1945,9 @@
       ]
     },
     "Bitcoin": {
-      "price": 43962.99,
+      "price": 44823.5,
       "start_price": 88731.98,
-      "ytd_pct": -50.45,
+      "ytd_pct": -49.48,
       "color": "#ff8800",
       "chart": [
         {
@@ -3347,15 +3347,15 @@
           "v": 49.85
         },
         {
-          "t": "2026-12-16",
-          "v": 49.55
+          "t": "2026-12-17",
+          "v": 50.52
         }
       ]
     },
     "Silver": {
-      "price": 42.53,
+      "price": 42.8,
       "start_price": 70.56,
-      "ytd_pct": -39.71,
+      "ytd_pct": -39.34,
       "color": "#aaaaaa",
       "chart": [
         {
@@ -4320,14 +4320,14 @@
         },
         {
           "t": "2026-12-16",
-          "v": 60.29
+          "v": 60.66
         }
       ]
     },
     "Long Bonds (TLT)": {
-      "price": 81.64,
+      "price": NaN,
       "start_price": 83.41,
-      "ytd_pct": -2.12,
+      "ytd_pct": NaN,
       "color": "#4488ff",
       "chart": [
         {
@@ -5292,7 +5292,7 @@
         },
         {
           "t": "2026-12-16",
-          "v": 97.88
+          "v": NaN
         }
       ]
     },
@@ -6281,9 +6281,9 @@
       ]
     },
     "DXY": {
-      "price": 106.59,
+      "price": 106.51,
       "start_price": 98.42,
-      "ytd_pct": 8.3,
+      "ytd_pct": 8.22,
       "color": "#aa44ff",
       "chart": [
         {
@@ -7248,7 +7248,7 @@
         },
         {
           "t": "2026-12-16",
-          "v": 108.3
+          "v": 108.22
         }
       ]
     }
@@ -7259,5 +7259,5 @@
     "reliability": "live",
     "notes": "All assets rebased to 100 at Jan 1 of current year for YTD comparison. S&P 500 added Apr 2026 to show gold/stocks divergence during Liberation Day tariff event."
   },
-  "last_updated": "2026-12-16T21:37:16Z"
+  "last_updated": "2026-12-17T02:09:08Z"
 }
