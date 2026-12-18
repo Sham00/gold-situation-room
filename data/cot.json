@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-14",
-  "gold_managed_money_long": 132002,
-  "gold_managed_money_short": 24373,
-  "gold_managed_money_net": 107629,
-  "gold_commercial_long": 12828,
-  "gold_commercial_short": 13549,
-  "gold_commercial_net": -721,
-  "gold_open_interest": 364820,
+  "report_date": "2026-12-16",
+  "gold_managed_money_long": 131231,
+  "gold_managed_money_short": 24321,
+  "gold_managed_money_net": 106910,
+  "gold_commercial_long": 13314,
+  "gold_commercial_short": 13466,
+  "gold_commercial_net": -152,
+  "gold_open_interest": 365321,
   "source": "CFTC Commitments of Traders",
-  "source_status": "Live CFTC data \u2014 155 weeks parsed",
+  "source_status": "Live CFTC data \u2014 156 weeks parsed",
   "history": [
     {
       "t": "2024-01-02",
@@ -629,14 +629,18 @@
     {
       "t": "2026-12-14",
       "v": 107629
+    },
+    {
+      "t": "2026-12-16",
+      "v": 106910
     }
   ],
-  "net_percentile": 39.7,
+  "net_percentile": 39.3,
   "data_quality": {
     "source": "CFTC Commitment of Traders (cftc.gov) \u2014 COMEX Gold Futures disaggregated report",
     "freshness": "weekly (published Fridays for prior Tuesday data)",
     "reliability": "live",
     "notes": "COT data lags 3-4 days. Percentile computed vs trailing 3Y history."
   },
-  "last_updated": "2026-12-18T19:37:36Z"
+  "last_updated": "2026-12-18T23:29:31Z"
 }
