@@ -5,7 +5,7 @@
       "price": 333.99,
       "change": -3.82,
       "change_pct": -1.13,
-      "tonnes_est": 735.8,
+      "tonnes_est": 735.2,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
       "daily_change_est": -3.3,
       "ytd_pct": -16.14,
@@ -1023,7 +1023,7 @@
       "price": 68.5,
       "change": -0.81,
       "change_pct": -1.17,
-      "tonnes_est": 562.4,
+      "tonnes_est": 562.0,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
       "daily_change_est": -2.6,
       "ytd_pct": -16.01,
@@ -2041,7 +2041,7 @@
       "price": 27.51,
       "change": -0.4,
       "change_pct": -1.43,
-      "tonnes_est": 113.1,
+      "tonnes_est": 113.0,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
       "daily_change_est": -0.6,
       "ytd_pct": -16.96,
@@ -5091,12 +5091,12 @@
       ]
     }
   },
-  "total_holdings_tonnes_est": 1471.3,
+  "total_holdings_tonnes_est": 1470.2,
   "data_quality": {
     "source": "yfinance ETF prices + shares_outstanding (GLD, IAU, PHYS, BAR, SGOL). Tonnes from AUM\u00f7gold_price.",
     "freshness": "daily",
     "reliability": "estimate",
     "notes": "Tonnes = shares_outstanding \u00d7 ETF_price \u00f7 (gold_price \u00d7 32150.7). Falls back to hardcoded if shares unavailable."
   },
-  "last_updated": "2026-12-19T04:41:23Z"
+  "last_updated": "2026-12-19T10:32:36Z"
 }
