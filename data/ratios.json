@@ -3,7 +3,7 @@
     "gold_silver": 86.0408,
     "gold_oil": 45.2665,
     "gold_spx": 0.5037,
-    "gold_btc": 0.078,
+    "gold_btc": 0.0784,
     "gold_copper": 683.2435
   },
   "ratio_charts": {
@@ -3027,10 +3027,6 @@
     ],
     "gold_btc": [
       {
-        "t": "2025-12-19",
-        "v": 0.0498
-      },
-      {
         "t": "2025-12-22",
         "v": 0.0505
       },
@@ -5061,7 +5057,7 @@
       "min": 0.0257,
       "max": 1.4545,
       "mean": 0.1545,
-      "current_percentile": 53.1
+      "current_percentile": 53.3
     },
     "gold_copper": {
       "min": 373.5319,
@@ -7088,5 +7084,5 @@
     "reliability": "live",
     "notes": "All ratios computed from daily closing prices via yfinance."
   },
-  "last_updated": "2026-12-19T22:52:54Z"
+  "last_updated": "2026-12-20T01:45:04Z"
 }
