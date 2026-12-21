@@ -2,20 +2,16 @@
   "etfs": {
     "GLD": {
       "name": "SPDR Gold Shares",
-      "price": 333.99,
-      "change": -0.91,
-      "change_pct": -0.27,
-      "tonnes_est": 740.0,
+      "price": 331.29,
+      "change": -3.84,
+      "change_pct": -1.15,
+      "tonnes_est": 737.6,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
-      "daily_change_est": -0.8,
-      "ytd_pct": -16.14,
-      "week7_pct": -5.31,
-      "week4_pct": -2.11,
+      "daily_change_est": -3.4,
+      "ytd_pct": -16.82,
+      "week7_pct": -2.03,
+      "week4_pct": -1.16,
       "chart_1y": [
-        {
-          "t": "2025-12-19",
-          "v": 399.02
-        },
         {
           "t": "2025-12-22",
           "v": 408.23
@@ -1015,25 +1011,25 @@
         {
           "t": "2026-12-18",
           "v": 333.99
+        },
+        {
+          "t": "2026-12-21",
+          "v": 331.29
         }
       ]
     },
     "IAU": {
       "name": "iShares Gold Trust",
-      "price": 68.5,
-      "change": -0.2,
-      "change_pct": -0.29,
-      "tonnes_est": 565.7,
+      "price": 67.95,
+      "change": -0.71,
+      "change_pct": -1.03,
+      "tonnes_est": 563.8,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
-      "daily_change_est": -0.6,
-      "ytd_pct": -16.01,
-      "week7_pct": -5.27,
-      "week4_pct": -2.09,
+      "daily_change_est": -2.3,
+      "ytd_pct": -16.69,
+      "week7_pct": -2.02,
+      "week4_pct": -1.12,
       "chart_1y": [
-        {
-          "t": "2025-12-19",
-          "v": 81.71
-        },
         {
           "t": "2025-12-22",
           "v": 83.59
@@ -2033,25 +2029,25 @@
         {
           "t": "2026-12-18",
           "v": 68.5
+        },
+        {
+          "t": "2026-12-21",
+          "v": 67.95
         }
       ]
     },
     "PHYS": {
       "name": "Sprott Physical Gold",
-      "price": 27.51,
-      "change": -0.03,
-      "change_pct": -0.11,
-      "tonnes_est": 113.7,
+      "price": 27.26,
+      "change": -0.28,
+      "change_pct": -1.01,
+      "tonnes_est": 113.2,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
-      "daily_change_est": -0.0,
-      "ytd_pct": -16.96,
-      "week7_pct": -5.07,
-      "week4_pct": -1.82,
+      "daily_change_est": -0.5,
+      "ytd_pct": -17.72,
+      "week7_pct": -1.73,
+      "week4_pct": -0.91,
       "chart_1y": [
-        {
-          "t": "2025-12-19",
-          "v": 33.11
-        },
         {
           "t": "2025-12-22",
           "v": 33.89
@@ -3051,25 +3047,25 @@
         {
           "t": "2026-12-18",
           "v": 27.51
+        },
+        {
+          "t": "2026-12-21",
+          "v": 27.26
         }
       ]
     },
     "BAR": {
       "name": "GraniteShares Gold",
-      "price": 35.86,
-      "change": -0.56,
-      "change_pct": -1.54,
+      "price": 35.57,
+      "change": -0.43,
+      "change_pct": -1.19,
       "tonnes_est": 18,
       "tonnes_source": "hardcoded estimate",
       "daily_change_est": -0.1,
-      "ytd_pct": -15.96,
-      "week7_pct": -5.36,
-      "week4_pct": -2.08,
+      "ytd_pct": -16.64,
+      "week7_pct": -2.09,
+      "week4_pct": -1.14,
       "chart_1y": [
-        {
-          "t": "2025-12-19",
-          "v": 42.76
-        },
         {
           "t": "2025-12-22",
           "v": 43.75
@@ -4069,25 +4065,25 @@
         {
           "t": "2026-12-18",
           "v": 35.86
+        },
+        {
+          "t": "2026-12-21",
+          "v": 35.57
         }
       ]
     },
     "SGOL": {
       "name": "Aberdeen Physical Gold",
-      "price": 34.7,
-      "change": -0.05,
-      "change_pct": -0.14,
+      "price": 34.42,
+      "change": -0.33,
+      "change_pct": -0.95,
       "tonnes_est": 42,
       "tonnes_source": "hardcoded estimate",
-      "daily_change_est": -0.0,
-      "ytd_pct": -15.94,
-      "week7_pct": -5.24,
-      "week4_pct": -2.09,
+      "daily_change_est": -0.2,
+      "ytd_pct": -16.62,
+      "week7_pct": -2.02,
+      "week4_pct": -1.12,
       "chart_1y": [
-        {
-          "t": "2025-12-19",
-          "v": 41.36
-        },
         {
           "t": "2025-12-22",
           "v": 42.31
@@ -5087,16 +5083,20 @@
         {
           "t": "2026-12-18",
           "v": 34.7
+        },
+        {
+          "t": "2026-12-21",
+          "v": 34.42
         }
       ]
     }
   },
-  "total_holdings_tonnes_est": 1479.4,
+  "total_holdings_tonnes_est": 1474.6,
   "data_quality": {
     "source": "yfinance ETF prices + shares_outstanding (GLD, IAU, PHYS, BAR, SGOL). Tonnes from AUM\u00f7gold_price.",
     "freshness": "daily",
     "reliability": "estimate",
     "notes": "Tonnes = shares_outstanding \u00d7 ETF_price \u00f7 (gold_price \u00d7 32150.7). Falls back to hardcoded if shares unavailable."
   },
-  "last_updated": "2026-12-21T12:50:32Z"
+  "last_updated": "2026-12-21T21:34:50Z"
 }
