@@ -1,10 +1,10 @@
 {
   "ratios": {
-    "gold_silver": 85.257,
-    "gold_oil": 45.5806,
-    "gold_spx": 0.5037,
-    "gold_btc": 0.0795,
-    "gold_copper": 674.844
+    "gold_silver": 84.6348,
+    "gold_oil": 45.3037,
+    "gold_spx": 0.5047,
+    "gold_btc": 0.0809,
+    "gold_copper": 666.0642
   },
   "ratio_charts": {
     "gold_silver": [
@@ -1010,7 +1010,7 @@
       },
       {
         "t": "2026-12-20",
-        "v": 85.257
+        "v": 84.6543
       }
     ],
     "gold_oil": [
@@ -2016,7 +2016,7 @@
       },
       {
         "t": "2026-12-20",
-        "v": 45.5806
+        "v": 45.3037
       }
     ],
     "gold_spx": [
@@ -4021,10 +4021,6 @@
       {
         "t": "2026-12-18",
         "v": 0.0805
-      },
-      {
-        "t": "2026-12-20",
-        "v": 0.0795
       }
     ],
     "gold_copper": [
@@ -5030,7 +5026,7 @@
       },
       {
         "t": "2026-12-20",
-        "v": 674.8441
+        "v": 666.0642
       }
     ]
   },
@@ -5038,32 +5034,32 @@
     "gold_silver": {
       "min": 49.3406,
       "max": 120.1717,
-      "mean": 81.0558,
-      "current_percentile": 66.1
+      "mean": 81.0547,
+      "current_percentile": 62.1
     },
     "gold_oil": {
       "min": 15.5424,
       "max": 101.7414,
-      "mean": 32.8021,
-      "current_percentile": 79.9
+      "mean": 32.8016,
+      "current_percentile": 79.3
     },
     "gold_spx": {
       "min": 0.3788,
       "max": 0.7654,
       "mean": 0.4937,
-      "current_percentile": 63.8
+      "current_percentile": 64.4
     },
     "gold_btc": {
       "min": 0.0257,
       "max": 1.4545,
       "mean": 0.1545,
-      "current_percentile": 53.4
+      "current_percentile": 54.8
     },
     "gold_copper": {
       "min": 373.5319,
       "max": 896.0743,
-      "mean": 543.4048,
-      "current_percentile": 84.9
+      "mean": 543.388,
+      "current_percentile": 83.1
     }
   },
   "dxy_chart": [
@@ -6069,7 +6065,7 @@
     },
     {
       "t": "2026-12-20",
-      "v": 106.39
+      "v": 106.29
     }
   ],
   "gold_1y_chart": [
@@ -7075,7 +7071,7 @@
     },
     {
       "t": "2026-12-20",
-      "v": 3677.9
+      "v": 3685.0
     }
   ],
   "data_quality": {
@@ -7084,5 +7080,5 @@
     "reliability": "live",
     "notes": "All ratios computed from daily closing prices via yfinance."
   },
-  "last_updated": "2026-12-20T23:14:44Z"
+  "last_updated": "2026-12-21T04:56:16Z"
 }
