@@ -1,10 +1,10 @@
 {
   "ratios": {
-    "gold_silver": 87.5036,
-    "gold_oil": 42.9839,
+    "gold_silver": 87.158,
+    "gold_oil": 44.1111,
     "gold_spx": NaN,
-    "gold_btc": 0.0766,
-    "gold_copper": 661.5639
+    "gold_btc": 0.0765,
+    "gold_copper": 663.0024
   },
   "ratio_charts": {
     "gold_silver": [
@@ -1014,7 +1014,7 @@
       },
       {
         "t": "2026-12-23",
-        "v": 87.5036
+        "v": 87.158
       }
     ],
     "gold_oil": [
@@ -2024,7 +2024,7 @@
       },
       {
         "t": "2026-12-23",
-        "v": 42.9839
+        "v": 44.1111
       }
     ],
     "gold_spx": [
@@ -4035,8 +4035,12 @@
         "v": 0.0808
       },
       {
+        "t": "2026-12-22",
+        "v": 0.0752
+      },
+      {
         "t": "2026-12-23",
-        "v": 0.0766
+        "v": 0.0765
       }
     ],
     "gold_copper": [
@@ -5046,7 +5050,7 @@
       },
       {
         "t": "2026-12-23",
-        "v": 661.5639
+        "v": 663.0024
       }
     ]
   },
@@ -5054,14 +5058,14 @@
     "gold_silver": {
       "min": 49.3406,
       "max": 120.1717,
-      "mean": 81.0697,
-      "current_percentile": 79.5
+      "mean": 81.069,
+      "current_percentile": 77.1
     },
     "gold_oil": {
       "min": 15.5424,
       "max": 101.7414,
-      "mean": 32.821,
-      "current_percentile": 76.1
+      "mean": 32.8231,
+      "current_percentile": 77.2
     },
     "gold_spx": {
       "min": 0.3788,
@@ -5078,8 +5082,8 @@
     "gold_copper": {
       "min": 373.5319,
       "max": 896.0743,
-      "mean": 543.6468,
-      "current_percentile": 83.0
+      "mean": 543.6495,
+      "current_percentile": 82.8
     }
   },
   "dxy_chart": [
@@ -6085,7 +6089,7 @@
     },
     {
       "t": "2026-12-23",
-      "v": 106.29
+      "v": 106.32
     }
   ],
   "gold_1y_chart": [
@@ -7095,7 +7099,7 @@
     },
     {
       "t": "2026-12-23",
-      "v": 3599.9
+      "v": 3612.7
     }
   ],
   "data_quality": {
@@ -7104,5 +7108,5 @@
     "reliability": "live",
     "notes": "All ratios computed from daily closing prices via yfinance."
   },
-  "last_updated": "2026-12-23T05:35:25Z"
+  "last_updated": "2026-12-23T13:27:57Z"
 }
