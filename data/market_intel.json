@@ -2,6 +2,14 @@
   "alerts": [
     {
       "type": "cb_buying",
+      "headline": "China, Poland central banks lead gold purchases as some nations offload reserves - South China Morning Post",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2",
+      "significance": "high",
+      "ts": "Fri, 18 Dec 2026 01:00:09 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2dnWDhSNTVOQm5ZandTcF9tRGY1eWtGeTdTTnlHVUZFMmVRd0V1c25Na1BjU3NVNGV1aWlya1NIYnc0Mm9adWJyX2l3QmEwcmRxTXJGa2szSjQ4NFRuRFl5RVUtOC0xM3lyNDVvdlBn0gHWAUFVX3lxTE9FZ3hpVGN6NUlYOFVLbW5DYWNDd0NZaF9jWThFVUljZ2U1cUtGS05JYTBPVGxHODJMX3V5RjdkT2p6NGlkWld4eFZpUGE0RmhyV1QzdVRQNVdCdnd5MHZWWXVsMVF3NmplaGZ6cG1ybi1Jd2ZYMkN4YnNTaTVTOFY1bnB3SlNabTJUMnlBZGVOemc5cGJ2d3RJSEJFY21iSm5XUXYzODcydlcyODRzLUhvdXZBSURaNVROOWNrNUZBYzdaTkVEdTI1WWNicll2MnFNeWJWWXc?oc=5"
+    },
+    {
+      "type": "cb_buying",
       "headline": "China Keeps Buying Gold \u2013 Could Its Reserves Eventually Rival America\u2019s? - CoinWeek",
       "detail": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPamdpanhaZ2xZY2dxb3RqbkNhbXhaaFlOeWxhUWpTZGg4S19jVjlVV19JS0lQdkVFUnNyeW9CUkVFYkE4cElCWExvblYzNzJEajRra0g2WThIOEhwM3daRW5leUhnNFZ4d0JqR2R1NH",
       "significance": "high",
@@ -18,19 +26,19 @@
     },
     {
       "type": "etf_outflow",
-      "headline": "Gold ETF Outflows Hit $1.6 Billion in November - GoldSilver",
-      "detail": "",
-      "significance": "medium",
-      "ts": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenZEc0p3enRJVEV2QXdCQzFaNnNQWnMyMDJmSTRLT1ZXeXR0R3YzclVnYmlDa013SWxDaFB4c2NQakY2NWc5T1J0TW05QnpvQ1FmR3dhUFJ2NmQ2UXd2ZXdCdFd2Wkhyb0pDZ2hKOVItRGxhdjN4Q1puSHdCREE5YmtUQVhzeWhXVU1YVkRn?oc=5"
-    },
-    {
-      "type": "etf_outflow",
       "headline": "Four-month Gold ETF inflow streak ended in november with modest outflows - FXStreet",
       "detail": "",
       "significance": "medium",
       "ts": "Tue, 08 Dec 2026 08:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGxWNmtnZXN6TGRYSkwyLThPM2JDRERtS05rSFFVQkFweXQwdEoyLWdDSGpXd1Q4dTdwN0J0cF9HamM4MXZvYnByd2luZ1Z5Umd1Nnc1cnAwRmFXOGZFVUFGTTVId2FDT000X0VYd1ZiYXpDb3N1VVhiVDBXamJGaUh1eXdEdS1aNDFZQU1yYmZTOWU0cExndTJ4SE91cDI0eWtRSFljVlRwcVBoTXdYOHl0ZGpheGxDYS1n?oc=5"
+    },
+    {
+      "type": "etf_outflow",
+      "headline": "Gold ETF Outflows Hit $1.6 Billion in November - GoldSilver",
+      "detail": "",
+      "significance": "medium",
+      "ts": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenZEc0p3enRJVEV2QXdCQzFaNnNQWnMyMDJmSTRLT1ZXeXR0R3YzclVnYmlDa013SWxDaFB4c2NQakY2NWc5T1J0TW05QnpvQ1FmR3dhUFJ2NmQ2UXd2ZXdCdFd2Wkhyb0pDZ2hKOVItRGxhdjN4Q1puSHdCREE5YmtUQVhzeWhXVU1YVkRn?oc=5"
     },
     {
       "type": "etf_inflow",
@@ -58,29 +66,21 @@
     },
     {
       "type": "backwardation",
-      "headline": "GOLD IN BACKWARDATION: Spot $3612.7 > Dec 2026 $3603.5",
+      "headline": "GOLD IN BACKWARDATION: Spot $3621.8 > Dec 2026 $3606.2",
       "detail": "Physical gold in backwardation signals strong immediate demand exceeding near-term supply. Historically bullish.",
       "significance": "high",
-      "ts": "2026-12-23T13:28:43Z",
+      "ts": "2026-12-23T19:52:18Z",
       "link": ""
     },
     {
       "type": "rsi_approaching_oversold",
-      "headline": "\ud83d\udcc9 RSI APPROACHING OVERSOLD: Gold RSI at 34.8 \u2014 historically precedes mean-reversion bounces",
-      "detail": "RSI in the 30-40 range has historically preceded gold price rebounds. Watch for a reversal signal. Current RSI: 34.8",
+      "headline": "\ud83d\udcc9 RSI APPROACHING OVERSOLD: Gold RSI at 35.9 \u2014 historically precedes mean-reversion bounces",
+      "detail": "RSI in the 30-40 range has historically preceded gold price rebounds. Watch for a reversal signal. Current RSI: 35.9",
       "significance": "medium",
-      "ts": "2026-12-23T13:28:43Z",
-      "link": ""
-    },
-    {
-      "type": "ma50_break",
-      "headline": "\u26a0\ufe0f BELOW 50-DAY MA: Gold at $3,613 trading under 50-DMA ($3,859) \u2014 watch for support",
-      "detail": "Price below 50-day moving average can signal short-term bearish momentum.",
-      "significance": "medium",
-      "ts": "2026-12-23T13:28:43Z",
+      "ts": "2026-12-23T19:52:18Z",
       "link": ""
     }
   ],
-  "last_scan": "2026-12-23T13:28:43Z",
-  "last_updated": "2026-12-23T13:28:46Z"
+  "last_scan": "2026-12-23T19:52:18Z",
+  "last_updated": "2026-12-23T19:52:21Z"
 }
