@@ -5,12 +5,12 @@
       "price": 331.31,
       "change": 1.28,
       "change_pct": 0.39,
-      "tonnes_est": 738.2,
+      "tonnes_est": 731.0,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
       "daily_change_est": 1.1,
       "ytd_pct": -16.81,
-      "week7_pct": -2.78,
-      "week4_pct": 2.61,
+      "week7_pct": -1.21,
+      "week4_pct": -0.51,
       "chart_1y": [
         {
           "t": "2025-12-24",
@@ -1009,6 +1009,10 @@
           "v": 331.29
         },
         {
+          "t": "2026-12-22",
+          "v": 329.68
+        },
+        {
           "t": "2026-12-23",
           "v": 331.31
         }
@@ -1019,12 +1023,12 @@
       "price": 67.94,
       "change": 0.24,
       "change_pct": 0.35,
-      "tonnes_est": 564.2,
+      "tonnes_est": 558.7,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
       "daily_change_est": 0.8,
       "ytd_pct": -16.7,
-      "week7_pct": -2.78,
-      "week4_pct": 2.58,
+      "week7_pct": -1.21,
+      "week4_pct": -0.54,
       "chart_1y": [
         {
           "t": "2025-12-24",
@@ -2023,6 +2027,10 @@
           "v": 67.95
         },
         {
+          "t": "2026-12-22",
+          "v": 67.62
+        },
+        {
           "t": "2026-12-23",
           "v": 67.94
         }
@@ -2033,12 +2041,12 @@
       "price": 27.29,
       "change": 0.14,
       "change_pct": 0.52,
-      "tonnes_est": 113.5,
+      "tonnes_est": 112.4,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
       "daily_change_est": 0.2,
       "ytd_pct": -17.63,
-      "week7_pct": -2.33,
-      "week4_pct": 2.79,
+      "week7_pct": -0.8,
+      "week4_pct": -0.18,
       "chart_1y": [
         {
           "t": "2025-12-24",
@@ -3037,6 +3045,10 @@
           "v": 27.26
         },
         {
+          "t": "2026-12-22",
+          "v": 27.11
+        },
+        {
           "t": "2026-12-23",
           "v": 27.29
         }
@@ -3051,8 +3063,8 @@
       "tonnes_source": "hardcoded estimate",
       "daily_change_est": 0.0,
       "ytd_pct": -16.62,
-      "week7_pct": -2.71,
-      "week4_pct": 2.62,
+      "week7_pct": -1.17,
+      "week4_pct": -0.45,
       "chart_1y": [
         {
           "t": "2025-12-24",
@@ -4051,6 +4063,10 @@
           "v": 35.57
         },
         {
+          "t": "2026-12-22",
+          "v": 35.38
+        },
+        {
           "t": "2026-12-23",
           "v": 35.58
         }
@@ -4065,8 +4081,8 @@
       "tonnes_source": "hardcoded estimate",
       "daily_change_est": 0.1,
       "ytd_pct": -16.59,
-      "week7_pct": -2.71,
-      "week4_pct": 2.65,
+      "week7_pct": -1.15,
+      "week4_pct": -0.4,
       "chart_1y": [
         {
           "t": "2025-12-24",
@@ -5065,18 +5081,22 @@
           "v": 34.42
         },
         {
+          "t": "2026-12-22",
+          "v": 34.26
+        },
+        {
           "t": "2026-12-23",
           "v": 34.43
         }
       ]
     }
   },
-  "total_holdings_tonnes_est": 1475.9,
+  "total_holdings_tonnes_est": 1462.1,
   "data_quality": {
     "source": "yfinance ETF prices + shares_outstanding (GLD, IAU, PHYS, BAR, SGOL). Tonnes from AUM\u00f7gold_price.",
     "freshness": "daily",
     "reliability": "estimate",
     "notes": "Tonnes = shares_outstanding \u00d7 ETF_price \u00f7 (gold_price \u00d7 32150.7). Falls back to hardcoded if shares unavailable."
   },
-  "last_updated": "2026-12-24T00:05:25Z"
+  "last_updated": "2026-12-24T07:13:19Z"
 }
