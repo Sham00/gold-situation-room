@@ -1993,9 +1993,9 @@
       ]
     },
     "Bitcoin": {
-      "price": 48487.27,
+      "price": 49466.82,
       "start_price": 88731.98,
-      "ytd_pct": -45.36,
+      "ytd_pct": -44.25,
       "color": "#ff8800",
       "chart": [
         {
@@ -3427,8 +3427,8 @@
           "v": 52.97
         },
         {
-          "t": "2026-12-24",
-          "v": 54.64
+          "t": "2026-12-25",
+          "v": 55.75
         }
       ]
     },
@@ -4429,9 +4429,9 @@
       ]
     },
     "Long Bonds (TLT)": {
-      "price": 79.67,
+      "price": NaN,
       "start_price": 83.07,
-      "ytd_pct": -4.1,
+      "ytd_pct": NaN,
       "color": "#4488ff",
       "chart": [
         {
@@ -5420,7 +5420,7 @@
         },
         {
           "t": "2026-12-24",
-          "v": 95.9
+          "v": NaN
         }
       ]
     },
@@ -7435,5 +7435,5 @@
     "reliability": "live",
     "notes": "All assets rebased to 100 at Jan 1 of current year for YTD comparison. S&P 500 added Apr 2026 to show gold/stocks divergence during Liberation Day tariff event."
   },
-  "last_updated": "2026-12-24T21:12:03Z"
+  "last_updated": "2026-12-25T02:18:13Z"
 }
