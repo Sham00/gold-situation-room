@@ -5059,7 +5059,7 @@
       "v": 5.04
     }
   ],
-  "dxy": 106.45,
+  "dxy": 106.55,
   "dxy_date": "2026-12-29",
   "dxy_chart": [
     {
@@ -6068,10 +6068,10 @@
     },
     {
       "t": "2026-12-29",
-      "v": 106.46
+      "v": 106.55
     }
   ],
-  "vix": 15.43,
+  "vix": 15.7,
   "vix_date": "2026-12-29",
   "vix_chart": [
     {
@@ -7089,6 +7089,10 @@
     {
       "t": "2026-12-28",
       "v": 15.43
+    },
+    {
+      "t": "2026-12-29",
+      "v": 15.7
     }
   ],
   "data_sources": {
@@ -8107,7 +8111,7 @@
     },
     {
       "t": "2026-12-29",
-      "v": 3629.0
+      "v": 3575.1
     }
   ],
   "next_fomc_date": null,
@@ -8123,5 +8127,5 @@
   "lease_rate_6m": 0.582,
   "lease_rate_source": "Estimated from futures basis (GOFO proxy). GOFO discontinued by LBMA in 2015; this uses GC=F term structure.",
   "backwardation": false,
-  "last_updated": "2026-12-29T07:59:17Z"
+  "last_updated": "2026-12-29T16:26:46Z"
 }
