@@ -2,15 +2,15 @@
   "etfs": {
     "GLD": {
       "name": "SPDR Gold Shares",
-      "price": 329.36,
-      "change": -3.44,
-      "change_pct": -1.03,
-      "tonnes_est": 740.3,
+      "price": 329.02,
+      "change": -3.78,
+      "change_pct": -1.14,
+      "tonnes_est": 736.8,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
-      "daily_change_est": -3.1,
-      "ytd_pct": -17.3,
-      "week7_pct": -1.71,
-      "week4_pct": 0.58,
+      "daily_change_est": -3.3,
+      "ytd_pct": -17.39,
+      "week7_pct": -1.81,
+      "week4_pct": 0.48,
       "chart_1y": [
         {
           "t": "2025-12-29",
@@ -1014,21 +1014,21 @@
         },
         {
           "t": "2026-12-28",
-          "v": 329.36
+          "v": 329.02
         }
       ]
     },
     "IAU": {
       "name": "iShares Gold Trust",
-      "price": 67.54,
-      "change": -0.64,
-      "change_pct": -0.93,
-      "tonnes_est": 565.8,
+      "price": 67.48,
+      "change": -0.7,
+      "change_pct": -1.03,
+      "tonnes_est": 563.2,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
-      "daily_change_est": -2.1,
-      "ytd_pct": -17.19,
-      "week7_pct": -1.73,
-      "week4_pct": 0.57,
+      "daily_change_est": -2.3,
+      "ytd_pct": -17.26,
+      "week7_pct": -1.82,
+      "week4_pct": 0.48,
       "chart_1y": [
         {
           "t": "2025-12-29",
@@ -2032,21 +2032,21 @@
         },
         {
           "t": "2026-12-28",
-          "v": 67.54
+          "v": 67.48
         }
       ]
     },
     "PHYS": {
       "name": "Sprott Physical Gold",
-      "price": 27.11,
-      "change": -0.32,
-      "change_pct": -1.15,
-      "tonnes_est": 113.7,
+      "price": 27.06,
+      "change": -0.37,
+      "change_pct": -1.35,
+      "tonnes_est": 113.1,
       "tonnes_source": "yfinance AUM\u00f7gold_price",
-      "daily_change_est": -0.5,
-      "ytd_pct": -18.17,
-      "week7_pct": -1.53,
-      "week4_pct": 0.82,
+      "daily_change_est": -0.6,
+      "ytd_pct": -18.32,
+      "week7_pct": -1.71,
+      "week4_pct": 0.63,
       "chart_1y": [
         {
           "t": "2025-12-29",
@@ -3050,21 +3050,21 @@
         },
         {
           "t": "2026-12-28",
-          "v": 27.11
+          "v": 27.06
         }
       ]
     },
     "BAR": {
       "name": "GraniteShares Gold",
-      "price": 35.35,
-      "change": -0.28,
-      "change_pct": -0.79,
+      "price": 35.32,
+      "change": -0.31,
+      "change_pct": -0.87,
       "tonnes_est": 18,
       "tonnes_source": "hardcoded estimate",
       "daily_change_est": -0.1,
-      "ytd_pct": -17.15,
-      "week7_pct": -1.81,
-      "week4_pct": 0.45,
+      "ytd_pct": -17.23,
+      "week7_pct": -1.89,
+      "week4_pct": 0.37,
       "chart_1y": [
         {
           "t": "2025-12-29",
@@ -4068,21 +4068,21 @@
         },
         {
           "t": "2026-12-28",
-          "v": 35.35
+          "v": 35.32
         }
       ]
     },
     "SGOL": {
       "name": "Aberdeen Physical Gold",
-      "price": 34.21,
-      "change": -0.32,
-      "change_pct": -0.93,
+      "price": 34.18,
+      "change": -0.35,
+      "change_pct": -1.01,
       "tonnes_est": 42,
       "tonnes_source": "hardcoded estimate",
       "daily_change_est": -0.2,
-      "ytd_pct": -17.13,
-      "week7_pct": -1.7,
-      "week4_pct": 0.56,
+      "ytd_pct": -17.2,
+      "week7_pct": -1.78,
+      "week4_pct": 0.47,
       "chart_1y": [
         {
           "t": "2025-12-29",
@@ -5086,17 +5086,17 @@
         },
         {
           "t": "2026-12-28",
-          "v": 34.21
+          "v": 34.18
         }
       ]
     }
   },
-  "total_holdings_tonnes_est": 1479.8,
+  "total_holdings_tonnes_est": 1473.1,
   "data_quality": {
     "source": "yfinance ETF prices + shares_outstanding (GLD, IAU, PHYS, BAR, SGOL). Tonnes from AUM\u00f7gold_price.",
     "freshness": "daily",
     "reliability": "estimate",
     "notes": "Tonnes = shares_outstanding \u00d7 ETF_price \u00f7 (gold_price \u00d7 32150.7). Falls back to hardcoded if shares unavailable."
   },
-  "last_updated": "2026-12-28T16:01:35Z"
+  "last_updated": "2026-12-29T00:53:28Z"
 }

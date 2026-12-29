@@ -2,7 +2,7 @@
   "reserves": [
     {
       "country": "United States",
-      "pct_of_reserves": 71.3,
+      "pct_of_reserves": 68.2,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 8133,
@@ -219,11 +219,12 @@
           "tonnes": 8133.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Germany",
-      "pct_of_reserves": 68.7,
+      "pct_of_reserves": 68.1,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 3352,
@@ -440,11 +441,12 @@
           "tonnes": 3352.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Italy",
-      "pct_of_reserves": 65.5,
+      "pct_of_reserves": 65.7,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 2452,
@@ -661,11 +663,12 @@
           "tonnes": 2452.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "France",
-      "pct_of_reserves": 67.2,
+      "pct_of_reserves": 66.2,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 2437,
@@ -882,11 +885,12 @@
           "tonnes": 2437.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Russia",
-      "pct_of_reserves": 28.1,
+      "pct_of_reserves": 44.6,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 2335,
@@ -1108,11 +1112,12 @@
           "date": "2022-03",
           "label": "Western sanctions freeze $300B reserves"
         }
-      ]
+      ],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "China",
-      "pct_of_reserves": 5.4,
+      "pct_of_reserves": 7.1,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 2280,
@@ -1342,11 +1347,12 @@
           "date": "2024-12",
           "label": "PBOC resumes buying"
         }
-      ]
+      ],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Switzerland",
-      "pct_of_reserves": 6.1,
+      "pct_of_reserves": 11.2,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 1040,
@@ -1563,11 +1569,12 @@
           "tonnes": 1040.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "India",
-      "pct_of_reserves": 10.2,
+      "pct_of_reserves": 14.5,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 876,
@@ -1793,11 +1800,12 @@
           "date": "2024-01",
           "label": "India surpasses 800t"
         }
-      ]
+      ],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Japan",
-      "pct_of_reserves": 4.6,
+      "pct_of_reserves": 7.2,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 846,
@@ -2014,11 +2022,12 @@
           "tonnes": 846.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Turkey",
-      "pct_of_reserves": 34.1,
+      "pct_of_reserves": 38.4,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 613,
@@ -2256,11 +2265,12 @@
           "date": "2026-02",
           "label": "Renewed selling \u2014 defense budget"
         }
-      ]
+      ],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Netherlands",
-      "pct_of_reserves": 59.2,
+      "pct_of_reserves": 60.3,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 612,
@@ -2477,11 +2487,12 @@
           "tonnes": 612.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Poland",
-      "pct_of_reserves": 16.4,
+      "pct_of_reserves": 18.0,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 420,
@@ -2715,11 +2726,12 @@
           "date": "2026-02",
           "label": "NBP proposes $13B gold sale"
         }
-      ]
+      ],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Uzbekistan",
-      "pct_of_reserves": 72.1,
+      "pct_of_reserves": 66.9,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 380,
@@ -2936,11 +2948,12 @@
           "tonnes": 380.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "United Kingdom",
-      "pct_of_reserves": 10.5,
+      "pct_of_reserves": 16.8,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 310,
@@ -3157,11 +3170,12 @@
           "tonnes": 310.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Kazakhstan",
-      "pct_of_reserves": 68.2,
+      "pct_of_reserves": 51.9,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 295,
@@ -3383,11 +3397,12 @@
           "date": "2023-01",
           "label": "NBK mandated accumulation programme"
         }
-      ]
+      ],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Singapore",
-      "pct_of_reserves": 4.5,
+      "pct_of_reserves": 6.1,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 225,
@@ -3613,11 +3628,12 @@
           "date": "2024-06",
           "label": "Singapore surpasses 220t"
         }
-      ]
+      ],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Brazil",
-      "pct_of_reserves": 2.8,
+      "pct_of_reserves": 4.2,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 130,
@@ -3834,11 +3850,12 @@
           "tonnes": 130.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "South Africa",
-      "pct_of_reserves": 13.1,
+      "pct_of_reserves": 19.1,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 125,
@@ -4055,11 +4072,12 @@
           "tonnes": 125.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Australia",
-      "pct_of_reserves": 6.2,
+      "pct_of_reserves": 12.8,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 80,
@@ -4276,11 +4294,12 @@
           "tonnes": 80.0
         }
       ],
-      "annotations": []
+      "annotations": [],
+      "pct_source": "World Bank API (live)"
     },
     {
       "country": "Czech Republic",
-      "pct_of_reserves": 3.9,
+      "pct_of_reserves": 3.0,
       "data_source": "hardcoded (2025-12)",
       "as_of_date": "2025-12",
       "reserves_tonnes": 45,
@@ -4506,7 +4525,8 @@
           "date": "2024-01",
           "label": "Reaches 40t milestone"
         }
-      ]
+      ],
+      "pct_source": "World Bank API (live)"
     }
   ],
   "net_monthly_pace_tonnes": 6.1,
@@ -4539,24 +4559,24 @@
       "sentiment": "positive"
     },
     {
-      "title": "Has China\u2019s 25-month gold-buying streak made it the world\u2019s No 3 holder? - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWTJ6a3V0N3Z6anhZTldiUGs1ejEwVDJrc2xoblZLUWxrVVZTdE05NS0xQ1NxSXVNTUduY2NoTE5OOW4tLUpsOTItR1JEc2JKQzhVclRlNzVKLVFMWjFGczZ2WGhKWDNTUnBxc0kyTFk3RHVKWVNkMlBEMWFlSVlhb1k0M3FtemNSVDlRVHJKWXZoOVF5OGhvZFQzX1ROUU1IQm5tQW5vUXI0VnRJWTlMd2JEOEpuOWlQZjNFTXE3MGQ0YXfSAcMBQVVfeXFMT0ZySklHT1g0ZFZtSF9SUEZoVmswMFJGZHNBbEVlSExMUzRjRFNHWDdORHA5dm5hQnJNTzlVZXNFbHotcllyZEJFTm96dVI0cVdhWGlGMGtZQWhpQnItczVIWm5vaFp6NFRXN2NCdjNMYVBORy1OcXNZb053bFl2ZTc5NktHRXZOZHNCem1kSXBKWW1PTWVnMFYxZ0dtbjJxYUNFX1F0NUhIMEZQbUZjR0ZNcUMwWlhPTm52dU1IVnhBSkxr?oc=5",
-      "source": "Google News PBOC Gold",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "title": "Central Banks Split on Gold as Price Swings - Yicai Global",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUdrMF96TGtJWi13SW1Kb09SSEh5b1VHVlFTUG1naDVTT1dxeDZGakphV2pKTEpwaFU2bmJTUjE0aDBoWlNOOWM1eGRZSTQ3dGViTldnaEY4UkpxS1dSN3E2U3h4TGFiN1c5U0s1cDhXbjByT3BMQ01YSmhfdXNSeHVn?oc=5",
+      "source": "Google News CB",
+      "published": "Wed, 16 Dec 2026 13:27:54 GMT",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
+      "source": "Google News CB",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
       "sentiment": "positive"
     },
     {
-      "title": "China seen to keep adding gold after likely rising to No 3 country holder - chinadailyhk",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCRFJTdzBDaHQ0dW5mS3hXWGRHUnFmV3Y0YVRDYUhONkFaOVhfc29pdjJaaUJaMFN4bjFnNkhRR0pCNnROV0lnSGFnU0pJcF85dWU4TndZaXQ?oc=5",
-      "source": "Google News PBOC Gold",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "sentiment": "positive"
-    },
-    {
-      "title": "TCMB President Karahan confirmed the allegations of gold sales. - Haberler.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDViVHkyeWhoM0gxbXgxZmdDeExadUxHTExyeGRTaEhHYVB2VmJyakVOVmNPbExqWnhsS2ZoRE93TzUwR0dRVTE3b2NncU43VXRiNUEtaHhmZEN6d3poS2pDMnVoQ01jb1BaSUdpRDU0RXFhcmNOMW9VOXYzdjlnclJCS3lFYktNeWc?oc=5",
-      "source": "Google News Turkey Gold",
-      "published": "Tue, 31 Mar 2026 07:00:00 GMT",
+      "title": "What Australia\u2019s gold sale tells us about central bank demand - ING THINK Economic and financial analysis | ING THINK",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnRIbXVDWmM3V3dLWDgtV2dlWkVQbl9qVktBYXc4bzhGSUdzbWdkUXB2Z3g4SW1VY1RzbFhxd0ZCbFFEVUZHTzktTF9sUHk1WUxtV1N4T1o5cmx2dU0zeWZ5Uy03M3hXSUJ3MlpWbU1lQTJ5MUVPNG5rbXg2QnVoTkhoSzVJT1AwQ211c0VHZG55VlVSb3E4?oc=5",
+      "source": "Google News CB",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
       "sentiment": "neutral"
     }
   ],
@@ -4566,5 +4586,5 @@
     "reliability": "estimate",
     "notes": "All live sources unavailable. Data from WGC quarterly reports."
   },
-  "last_updated": "2026-12-28T16:01:29Z"
+  "last_updated": "2026-12-29T00:53:22Z"
 }
