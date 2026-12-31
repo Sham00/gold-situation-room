@@ -1,9 +1,9 @@
 {
   "assets": {
     "Gold": {
-      "price": 3530.1,
+      "price": 3581.4,
       "start_price": 4329.6,
-      "ytd_pct": -18.47,
+      "ytd_pct": -17.28,
       "color": "#ffd700",
       "chart": [
         {
@@ -1004,7 +1004,11 @@
         },
         {
           "t": "2026-12-30",
-          "v": 81.53
+          "v": 81.61
+        },
+        {
+          "t": "2026-12-31",
+          "v": 82.72
         }
       ]
     },
@@ -2017,9 +2021,9 @@
       ]
     },
     "Bitcoin": {
-      "price": 50973.87,
+      "price": 51267.11,
       "start_price": 88731.98,
-      "ytd_pct": -42.55,
+      "ytd_pct": -42.22,
       "color": "#ff8800",
       "chart": [
         {
@@ -3475,15 +3479,19 @@
           "v": 54.13
         },
         {
+          "t": "2026-12-30",
+          "v": 56.28
+        },
+        {
           "t": "2026-12-31",
-          "v": 57.45
+          "v": 57.78
         }
       ]
     },
     "Silver": {
-      "price": 40.56,
+      "price": 42.51,
       "start_price": 70.56,
-      "ytd_pct": -42.51,
+      "ytd_pct": -39.76,
       "color": "#aaaaaa",
       "chart": [
         {
@@ -4484,7 +4492,11 @@
         },
         {
           "t": "2026-12-30",
-          "v": 57.49
+          "v": 57.08
+        },
+        {
+          "t": "2026-12-31",
+          "v": 60.24
         }
       ]
     },
@@ -6517,9 +6529,9 @@
       ]
     },
     "DXY": {
-      "price": 106.95,
+      "price": 107.13,
       "start_price": 98.42,
-      "ytd_pct": 8.67,
+      "ytd_pct": 8.85,
       "color": "#aa44ff",
       "chart": [
         {
@@ -7520,7 +7532,11 @@
         },
         {
           "t": "2026-12-30",
-          "v": 108.67
+          "v": 108.72
+        },
+        {
+          "t": "2026-12-31",
+          "v": 108.85
         }
       ]
     }
@@ -7531,5 +7547,5 @@
     "reliability": "live",
     "notes": "All assets rebased to 100 at Jan 1 of current year for YTD comparison. S&P 500 added Apr 2026 to show gold/stocks divergence during Liberation Day tariff event."
   },
-  "last_updated": "2026-12-31T00:57:40Z"
+  "last_updated": "2026-12-31T07:52:01Z"
 }
