@@ -1,9 +1,9 @@
 {
   "assets": {
     "Gold": {
-      "price": 3539.8,
+      "price": 3530.1,
       "start_price": 4329.6,
-      "ytd_pct": -18.24,
+      "ytd_pct": -18.47,
       "color": "#ffd700",
       "chart": [
         {
@@ -1004,14 +1004,14 @@
         },
         {
           "t": "2026-12-30",
-          "v": 81.76
+          "v": 81.53
         }
       ]
     },
     "S&P 500": {
-      "price": 7316.53,
+      "price": 7331.44,
       "start_price": 6858.47,
-      "ytd_pct": 6.68,
+      "ytd_pct": 6.9,
       "color": "#00cc88",
       "chart": [
         {
@@ -2012,14 +2012,14 @@
         },
         {
           "t": "2026-12-30",
-          "v": 106.68
+          "v": 106.9
         }
       ]
     },
     "Bitcoin": {
-      "price": 48307.26,
+      "price": 50973.87,
       "start_price": 88731.98,
-      "ytd_pct": -45.56,
+      "ytd_pct": -42.55,
       "color": "#ff8800",
       "chart": [
         {
@@ -3475,15 +3475,15 @@
           "v": 54.13
         },
         {
-          "t": "2026-12-30",
-          "v": 54.44
+          "t": "2026-12-31",
+          "v": 57.45
         }
       ]
     },
     "Silver": {
-      "price": 40.78,
+      "price": 40.56,
       "start_price": 70.56,
-      "ytd_pct": -42.2,
+      "ytd_pct": -42.51,
       "color": "#aaaaaa",
       "chart": [
         {
@@ -4484,14 +4484,14 @@
         },
         {
           "t": "2026-12-30",
-          "v": 57.8
+          "v": 57.49
         }
       ]
     },
     "Long Bonds (TLT)": {
-      "price": 79.34,
+      "price": 79.17,
       "start_price": 83.07,
-      "ytd_pct": -4.49,
+      "ytd_pct": -4.7,
       "color": "#4488ff",
       "chart": [
         {
@@ -5492,14 +5492,14 @@
         },
         {
           "t": "2026-12-30",
-          "v": 95.51
+          "v": 95.3
         }
       ]
     },
     "VIX": {
-      "price": 16.98,
+      "price": 16.82,
       "start_price": 14.51,
-      "ytd_pct": 17.02,
+      "ytd_pct": 15.92,
       "color": "#ff4444",
       "chart": [
         {
@@ -6512,14 +6512,14 @@
         },
         {
           "t": "2026-12-30",
-          "v": 117.02
+          "v": 115.92
         }
       ]
     },
     "DXY": {
-      "price": 106.93,
+      "price": 106.95,
       "start_price": 98.42,
-      "ytd_pct": 8.64,
+      "ytd_pct": 8.67,
       "color": "#aa44ff",
       "chart": [
         {
@@ -7520,7 +7520,7 @@
         },
         {
           "t": "2026-12-30",
-          "v": 108.64
+          "v": 108.67
         }
       ]
     }
@@ -7531,5 +7531,5 @@
     "reliability": "live",
     "notes": "All assets rebased to 100 at Jan 1 of current year for YTD comparison. S&P 500 added Apr 2026 to show gold/stocks divergence during Liberation Day tariff event."
   },
-  "last_updated": "2026-12-30T19:17:16Z"
+  "last_updated": "2026-12-31T00:57:40Z"
 }
