@@ -10,58 +10,58 @@
     {
       "month": 2,
       "name": "Feb",
-      "avg_return": 0.79,
-      "std_dev": 4.43,
-      "years_of_data": 9
+      "avg_return": -0.23,
+      "std_dev": 3.43,
+      "years_of_data": 8
     },
     {
       "month": 3,
       "name": "Mar",
-      "avg_return": 3.13,
-      "std_dev": 4.45,
-      "years_of_data": 8
+      "avg_return": 3.64,
+      "std_dev": 4.55,
+      "years_of_data": 7
     },
     {
       "month": 4,
       "name": "Apr",
-      "avg_return": 2.09,
-      "std_dev": 3.51,
-      "years_of_data": 9
+      "avg_return": 2.17,
+      "std_dev": 3.75,
+      "years_of_data": 8
     },
     {
       "month": 5,
       "name": "May",
-      "avg_return": 1.06,
-      "std_dev": 3.08,
-      "years_of_data": 9
+      "avg_return": 1.14,
+      "std_dev": 3.28,
+      "years_of_data": 8
     },
     {
       "month": 6,
       "name": "Jun",
-      "avg_return": -2.32,
-      "std_dev": 5.8,
-      "years_of_data": 9
+      "avg_return": -2.31,
+      "std_dev": 6.2,
+      "years_of_data": 8
     },
     {
       "month": 7,
       "name": "Jul",
-      "avg_return": 2.2,
-      "std_dev": 3.08,
-      "years_of_data": 9
+      "avg_return": 2.21,
+      "std_dev": 3.3,
+      "years_of_data": 8
     },
     {
       "month": 8,
       "name": "Aug",
-      "avg_return": 2.77,
-      "std_dev": 4.43,
-      "years_of_data": 9
+      "avg_return": 2.62,
+      "std_dev": 4.71,
+      "years_of_data": 8
     },
     {
       "month": 9,
       "name": "Sep",
-      "avg_return": -1.91,
-      "std_dev": 5.17,
-      "years_of_data": 8
+      "avg_return": -1.81,
+      "std_dev": 5.58,
+      "years_of_data": 7
     },
     {
       "month": 10,
@@ -73,31 +73,31 @@
     {
       "month": 11,
       "name": "Nov",
-      "avg_return": 1.89,
-      "std_dev": 4.79,
-      "years_of_data": 8
+      "avg_return": 2.26,
+      "std_dev": 5.06,
+      "years_of_data": 7
     },
     {
       "month": 12,
       "name": "Dec",
-      "avg_return": 2.79,
-      "std_dev": 1.48,
+      "avg_return": 1.28,
+      "std_dev": 4.33,
       "years_of_data": 7
     }
   ],
   "best_months": [
     "Mar",
     "Jan",
-    "Dec"
+    "Aug"
   ],
   "worst_months": [
-    "Oct",
+    "Feb",
     "Sep",
     "Jun"
   ],
-  "current_month": "Dec",
-  "current_month_avg": 2.79,
+  "current_month": "Jan",
+  "current_month_avg": 2.93,
   "years_analyzed": 10,
   "source": "yfinance GC=F 10-year monthly returns",
-  "last_updated": "2026-12-31T22:34:14Z"
+  "last_updated": "2027-01-01T03:40:37Z"
 }
