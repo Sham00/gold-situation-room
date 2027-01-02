@@ -1,10 +1,27 @@
 {
-  "assets": {},
+  "assets": {
+    "Bitcoin": {
+      "price": 46876.84,
+      "start_price": 47345.85,
+      "ytd_pct": -0.99,
+      "color": "#ff8800",
+      "chart": [
+        {
+          "t": "2027-01-01",
+          "v": 100.0
+        },
+        {
+          "t": "2027-01-02",
+          "v": 99.01
+        }
+      ]
+    }
+  },
   "data_quality": {
     "source": "yfinance (GC=F, ^GSPC, BTC-USD, SI=F, TLT, ^VIX, DX-Y.NYB) \u2014 YTD normalized to 100",
     "freshness": "daily",
     "reliability": "live",
     "notes": "All assets rebased to 100 at Jan 1 of current year for YTD comparison. S&P 500 added Apr 2026 to show gold/stocks divergence during Liberation Day tariff event."
   },
-  "last_updated": "2027-01-02T01:53:34Z"
+  "last_updated": "2027-01-02T08:56:59Z"
 }
